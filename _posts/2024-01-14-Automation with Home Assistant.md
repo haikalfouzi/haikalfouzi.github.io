@@ -25,7 +25,7 @@ Homelab hosted on my humble Raspi with services comprise of:
 
 {% include media.html file="home-assistant/automation.png" description="Simple automation to reduce electrical usage." %}
 {% include media.html file="home-assistant/zigbee mesh.png" description="Need to add more stuff in the zigbee network to grow its mesh. The current star topology mesh is very inefficient in routing signal command. And currently there's no option to manually control/optimize the mesh, but I hope HA or zigbee committee will enable it in the future." %}
-{% include media.html file="home-assistant/zigbee_mesh_update.png" description="Update on zigbee mesh network, aint it beautiful? 😍" %}
+{% include media.html file="home-assistant/zigbee_mesh_update.png" description="Update on zigbee mesh network, aint it beautiful?" %}
 {% include media.html file="home-assistant/htop.png" description="11 days without downtime. Pretty reliable eh" %}
 {% include media.html file="home-assistant/ups.png" description="UPS with auto shutdown enabled. Runtime on this cheap prolink battery for 20W load is around 45 minutes." %}
 {% include media.html file="home-assistant/power consumption.png" description="20W load will cost me around MYR95~ electricity annually. That's almost similar cost as subscribing to google one 100gb storage lol... but the experience of setting up a homelab is priceless ;P" %}

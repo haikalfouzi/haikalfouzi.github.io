@@ -8,8 +8,21 @@ title: Battle of Atlantic - Monte Carlo Simulation
 In the movie *Greyhound*, Commander Krause crosses the "Black Pit", the mid-Atlantic gap beyond the reach of air cover, where U-boats hunted Allied convoys. This page models one night surface attack on a convoy, lets you watch it, then repeats it thousands of times to ask how much each extra escort is worth.
 
 ## Tactical plot
+
 {% include media.html file="battle-of-atlantic/naval-nav-beginner.jpeg" %}
 Reference frame: convoy-stabilized ($+x$ ahead at 8 kn, $+y$ starboard). Solid velocity arrows show commanded ground/water motion (matching hull rotation); dashed arrows show predicted CPA vectors, firing cones show lead angles, and shaded ellipses show TMA/B-scan position uncertainty.
+
+| Short Form | Full Form / Meaning | Context on the Page |
+| :--- | :--- | :--- |
+| **CPA** | Closest Point of Approach | Dashed arrows showing predicted vectors where two moving vessels will pass nearest to each other if they keep their current course and speed. |
+| **TMA** | Target Motion Analysis | Shaded ellipses representing the margin of error or uncertainty in a target's estimated position, course, and speed. |
+| **B-scan** | B-scan (Range-Azimuth Radar Display) | Paired with TMA (`TMA/B-scan position uncertainty`) to describe radar/sensor uncertainty bounds around a contact. |
+| **LOS** | Line of Sight | Toggle option (`LOS occlusion`) that simulates whether a vessel's sensor beam is blocked by another ship's hull. |
+| **Type 271** | Type 271 Surface-Warning Radar | WWII British centimetric surface-search radar toggle used by Allied escorts to detect surfaced U-boats at night. |
+| **+x** | Positive X-axis (Ahead / Forward) | In the convoy-stabilized reference frame, represents the forward direction of convoy travel at 8 knots. |
+| **+y** | Positive Y-axis (Starboard / Right) | In the convoy-stabilized reference frame, represents the direction perpendicular to the right (starboard) side of the convoy. |
+| **kn** | Knots | Nautical unit of speed (`1 knot = 1 nautical mile per hour ≈ 1.852 km/h`); e.g., `8 kn` convoy speed. |
+| **U-boat** | *Unterseeboot* (German Submarine) | Shortened historical term for the German submarines hunting the Allied convoy. |
 
 <div id="boa">
 <style>
